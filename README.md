@@ -1,1 +1,0 @@
-# shoevy-website
